@@ -1,0 +1,14 @@
+.ProseMirror {
+  min-height: 160px;
+  padding: 12px;
+  border: 1px solid #4b5563;   /* gray-600 */
+  border-radius: 0.5rem;       /* rounded */
+  background-color: #1f2937;   /* gray-800 */
+  color: white;
+}
+
+.ProseMirror:focus {
+  border-color: #3b82f6;       /* blue-500 */
+  box-shadow: 0 0 0 1px #3b82f6;
+  outline: none;
+}

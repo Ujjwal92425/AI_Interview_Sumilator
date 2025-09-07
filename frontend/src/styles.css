@@ -1,0 +1,9 @@
+/* Global tweaks */
+html, body, #root { height: 100%; }
+* { box-sizing: border-box; }
+.no-copy {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
